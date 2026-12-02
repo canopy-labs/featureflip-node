@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.20.1 — 2026-12-02
+
+### Fixed
+
+- In Next.js, a client first created inside a request (a Server Component, Route Handler or `getServerSideProps`) now applies every flag change instead of only the first one after connecting (via `@featureflip/js`). (#6341)
+
 ## 2.20.0 — 2026-11-18
 
 ### Added
